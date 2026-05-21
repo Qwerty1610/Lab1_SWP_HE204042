@@ -44,7 +44,13 @@ body.light-theme {
   padding: 28px;
   box-shadow: var(--shadow);
   text-align: center;
-  transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: rgba(0, 0, 0, 0.2) 0 20px 30px -8px,
+    rgba(0, 0, 0, 0.1) 0 8px 12px -4px;
 }
 
 .card-header {
