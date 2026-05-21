@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+body:not(.light-theme) h1 {
+  color: var(--text-h);
+}
+
+body.light-theme h1 {
+  color: black
+} 
+
+body.light-theme {
+  --bg: #e0dddd;
+  --text: #09090b;
+  --text-h: #f8fafc;
+  --border: #2e303a;
+  --code-bg: #f2f2f3;
+  --accent: #c084fc;
+  --accent-bg: rgba(192, 132, 252, 0.15);
+  --accent-border: rgba(192, 132, 252, 0.5);
+  --shadow: rgba(0, 0, 0, 0.35) 0 12px 20px -5px,
+    rgba(0, 0, 0, 0.2) 0 6px 10px -3px;
+}
+
+.app-wrapper {
+  width: min(980px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 100%;
+  background: var(--code-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.hero-image {
+  width: 96px;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+}
+
+.theme-button,
+.action-button {
+  font: inherit;
+  border-radius: 999px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--accent);
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+.theme-button:hover,
+.action-button:hover {
+  transform: translateY(-2px);
+}
+
+.hobby-list {
+  display: inline-block;
+  text-align: center;
+  padding-left: 20px;
+  margin: 16px auto;
+}
+
+.hobby-list li {
+  margin: 6px 0;
+}
+
